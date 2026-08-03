@@ -1,0 +1,20 @@
+{
+  "name": "google-oauth-tauri-app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@9.15.5",
+  "scripts": {
+    "dev": "turbo run dev --filter=@yoophi/google-oauth-desktop",
+    "build": "turbo run build",
+    "check-types": "turbo run check-types",
+    "test": "turbo run test",
+    "tauri": "turbo run tauri --filter=@yoophi/google-oauth-desktop --",
+    "tauri:dev": "turbo run tauri:dev --filter=@yoophi/google-oauth-desktop --",
+    "tauri:build": "turbo run tauri:build --filter=@yoophi/google-oauth-desktop"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.8"
+  }
+}
+
